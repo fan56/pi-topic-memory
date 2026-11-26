@@ -3,3 +3,6 @@ node_modules/
 .rpiv/
 *.log
 .DS_Store
+
+# local verification/proof artifacts — never commit, never upload
+.proof/

@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+### Changed
+
+- Switch license from Apache-2.0 to Apache 2.0-NC (source-available, No Claude exclusion; see LICENSE).
+
 ## 0.5.1
 
 - **Housekeeping**: pi SDK devDependencies exact-pinned 1.2.0 -> 1.5.0

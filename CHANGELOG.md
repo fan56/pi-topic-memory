@@ -1,10 +1,14 @@
 # Changelog
 
-## Unreleased
+## 0.6.0
 
 ### Changed
 
 - Switch license from Apache-2.0 to Apache 2.0-NC (source-available, No Claude exclusion; see LICENSE).
+- **Housekeeping**: pi SDK devDependencies exact-pinned 1.5.0 -> 1.12.0
+  (pi-ai / pi-coding-agent / pi-tui), the nested lockfile closure
+  following at 1.12.0, so CI (`npm ci`) verifies against pi 1.12.0.
+  No behavior change.
 
 ## 0.5.1
 

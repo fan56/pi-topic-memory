@@ -1,6 +1,6 @@
 {
   "name": "@aiwayds/pi-topic-memory",
-  "version": "0.5.1",
+  "version": "0.6.0",
   "description": "OKF v0.2 topic memory for the pi coding agent: a local git-tracked knowledge bundle (~/.pi/agent/topics) with observe -> distill -> consolidate lanes, zero-LLM hot-path injection (pointer/digest, budgeted), five topic_* model tools, and the /topics command family. Ported from the author's dsh-topics-memory.",
   "type": "module",
   "license": "SEE LICENSE IN LICENSE",
@@ -68,9 +68,9 @@
     "@earendil-works/pi-coding-agent": "*"
   },
   "devDependencies": {
-    "@earendil-works/pi-ai": "1.5.0",
-    "@earendil-works/pi-coding-agent": "1.5.0",
-    "@earendil-works/pi-tui": "1.5.0",
+    "@earendil-works/pi-ai": "1.12.0",
+    "@earendil-works/pi-coding-agent": "1.12.0",
+    "@earendil-works/pi-tui": "1.12.0",
     "@types/node": "^22.0.0",
     "jiti": "^2.4.0",
     "typescript": "^5.6.0"
